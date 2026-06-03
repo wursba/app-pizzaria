@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Pizzaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Sistema de Gestão da Pizzaria</h1>
+
+    <div class="card">
+        <h2>Cadastro de Cliente</h2>
+
+        <input type="text" id="nomeCliente" placeholder="Nome do Cliente">
+        <input type="text" id="telefoneCliente" placeholder="Telefone">
+
+        <button onclick="cadastrarCliente()">
+            Cadastrar Cliente
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Novo Pedido</h2>
+
+        <input type="text" id="clientePedido" placeholder="Nome do Cliente">
+
+        <select id="pizza">
+            <option>Calabresa</option>
+            <option>Portuguesa</option>
+            <option>Frango com Catupiry</option>
+            <option>Marguerita</option>
+        </select>
+
+        <button onclick="criarPedido()">
+            Criar Pedido
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Clientes</h2>
+        <ul id="listaClientes"></ul>
+    </div>
+
+    <div class="card">
+        <h2>Pedidos</h2>
+        <ul id="listaPedidos"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
